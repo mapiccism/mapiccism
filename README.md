@@ -1,5 +1,5 @@
 
-  <a href="https://ibb.co/hRrk0mrm"><img src="https://i.ibb.co/gMQGYRQR/Untitled148-20261205134756.png" alt="poop" align="left" width="40%"></a>
+  <img width="40%" alt="poop" align="left" src="https://i.ibb.co/VYtHKzcg/Untitled148-20261205134756-1.png" />
 </div>
   <div align="center"><details>
           <summary>${\textsf{\color{#872a42}click}}$ ${\textsf{\color{#672a42}4}}$ ${\textsf{\color{#472a42}oomfs}}$</summary>
