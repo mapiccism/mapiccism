@@ -6,7 +6,7 @@
  <a href="https://github.com/juntality">@juntality</a> &nbsp;
    <br>
     <a href="https://github.com/TheBackspaces"><sub>@thebackspaces</a> 
-      <a href="https://github.com/humers-5178"><sub>@hummers-5178</a>
+      <a href="https://github.com/humers-5718"><sub>@hummers-5718</a>
       <br>
         <a href="https://github.com/retribite"><sub>@retribite</a>
           <a href="https://github.com/PLANETLORDD"><sub>@nova</a>
