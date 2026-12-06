@@ -9,7 +9,7 @@
       <a href="https://github.com/hummers-5718"><sub>@hummers-5718</a>
       <br>
         <a href="https://github.com/retribite"><sub>@retribite</a>
-          <a href="https://github.com/PLANETLORDD"><sub>@nova</a>
+          <a href="https://github.com/AG-NS"><sub>@null</a>
             <sub>@arrow</sub>
               <a href="https://github.com/xaden6"><sub>@xaden</a>
                 <a href="https://github.com/Longandragoncookieswife"><sub>@longandragoncookieswife</a>
